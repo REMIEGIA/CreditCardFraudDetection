@@ -1,0 +1,15 @@
+# Never commit the source dataset or private local data
+creditcard.csv
+data/
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
