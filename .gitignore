@@ -3,13 +3,27 @@ creditcard.csv
 data/
 *.parquet
 
-# Python
-__pycache__/
-*.py[cod]
+# Python environments and caches
 .venv/
 venv/
 .env
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
 
-# IDE
+# Temporary training and OS/IDE files
+catboost_info/
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/
+
+# Explicitly allow committed research results
+!results/
+!results/**

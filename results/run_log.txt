@@ -1,0 +1,16 @@
+2026-12-22 11:44:36,488 | INFO | Reading dataset: ..\creditcard.csv
+2026-12-22 11:44:37,252 | INFO | Shape=(284807, 31) | class counts={0: 284315, 1: 492}
+2026-12-22 11:44:37,484 | INFO | Train=227845 Test=56962 | train fraud=394 test fraud=98
+2026-12-22 11:44:37,489 | INFO | Unsupervised normal training rows=10000; train fraud prevalence=0.001729
+2026-12-22 11:44:38,547 | INFO | isolation_forest | PR-AUC=0.15535 ROC-AUC=0.95501 P=0.2458 R=0.2959 F1=0.2685
+2026-12-22 11:44:38,889 | INFO | local_outlier_factor | PR-AUC=0.42357 ROC-AUC=0.94887 P=0.3266 R=0.6633 F1=0.4377
+2026-12-22 11:44:39,468 | INFO | one_class_svm | PR-AUC=0.27827 ROC-AUC=0.95814 P=0.0193 R=0.9082 F1=0.0379
+2026-12-22 11:44:42,278 | INFO | autoencoder | PR-AUC=0.26133 ROC-AUC=0.95496 P=0.2674 R=0.4694 F1=0.3407
+2026-12-22 11:44:42,554 | INFO | gaussian_mixture_model | PR-AUC=0.41162 ROC-AUC=0.96501 P=0.4126 R=0.6020 F1=0.4896
+2026-12-22 11:44:43,889 | INFO | lightgbm | PR-AUC=0.88500 ROC-AUC=0.98278 P=0.8317 R=0.8571 F1=0.8442
+2026-12-22 11:44:45,509 | INFO | xgboost | PR-AUC=0.88161 ROC-AUC=0.98190 P=0.7727 R=0.8673 F1=0.8173
+2026-12-22 11:44:49,430 | INFO | catboost | PR-AUC=0.85582 ROC-AUC=0.97559 P=0.6825 R=0.8776 F1=0.7679
+2026-12-22 11:45:08,324 | INFO | random_forest | PR-AUC=0.85635 ROC-AUC=0.96774 P=0.8696 R=0.8163 F1=0.8421
+2026-12-22 11:45:08,575 | INFO | logistic_regression | PR-AUC=0.71691 ROC-AUC=0.97117 P=0.0596 R=0.9184 F1=0.1119
+2026-12-22 11:45:08,580 | INFO | Saved comparison table: results\model_comparison.csv
+2026-12-22 11:45:10,167 | INFO | Finished. Review results and run_log.txt in D:\G140A001\CreditCardFraudDetection\results
